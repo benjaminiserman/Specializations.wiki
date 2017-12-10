@@ -5,6 +5,5 @@ To Do:
 * Bows
 * Soul Staves
 * Jackhammers
-* Throwing Weapons
 * Shortswords
 * Armor (Throwing + Summoner helmets)
