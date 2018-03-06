@@ -1,9 +1,8 @@
 Welcome to the Specializations wiki!
 
 To Do:
-* Gauntlets
-* Bows
+* Gloves
 * Soul Staves
 * Jackhammers
-* Shortswords
-* Armor (Throwing + Summoner helmets)
+* Summoner Helmets
+*Actual wiki page
