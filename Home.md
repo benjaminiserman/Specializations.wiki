@@ -1,5 +1,7 @@
 Welcome to the Specializations wiki!
 
+![](http://javid.ddns.net/tModLoader/widget/widgetimage/Specializations.png)
+
 The Specializations mod for Terraria adds new weapon and armor options for the hardmode ores.
 
 # Items
