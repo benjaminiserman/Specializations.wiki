@@ -61,3 +61,12 @@ Chlorophyte Rapier: Inflicts Rapier Bleed and Poisoned debuffs. <br>
 ![](https://github.com/winggar/Specializations/blob/master/Items/Throwing/HallowedGrenade.png?raw=true) Hallowed Grenade | Consult the book of Armaments. <br>
 ![](https://github.com/winggar/Specializations/blob/master/Items/Throwing/ChlorophyteSpear.png?raw=true) Chlorophyte Spear | A tribal spear made of a glowing ore. <br>
 
+## Helmets
+In addition to the above weapons, the Specializations mod also adds a number of helmets. Each of the helmets is crafted with 10-12 bars of its respective metal's bars. <br>
+### Throwing
+![](https://github.com/winggar/Specializations/blob/master/Items/Armor/CobaltHood.png?raw=true) ![](https://github.com/winggar/Specializations/blob/master/Items/Armor/PalladiumCrown.png?raw=true) ![](https://github.com/winggar/Specializations/blob/master/Items/Armor/MythrilAnvilhelm.png?raw=true) ![](https://github.com/winggar/Specializations/blob/master/Items/Armor/OrichalcumHeaddress.png?raw=true) ![](https://github.com/winggar/Specializations/blob/master/Items/Armor/AdamantiteAntennae.png?raw=true) ![](https://github.com/winggar/Specializations/blob/master/Items/Armor/TitaniumCrown.png?raw=true) ![](https://github.com/winggar/Specializations/blob/master/Items/Armor/HallowedHat.png?raw=true) <br>
+
+All throwing helmets are made to allow the throwing class to compete in hardmode. Each has various stat increases, and the Palladium, Orichalcum, and Titanium helms share their set bonus with their vanilla cousins.
+
+### Summoning
+WIP
