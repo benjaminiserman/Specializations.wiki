@@ -5,4 +5,4 @@ To Do:
 * Soul Staves
 * Jackhammers
 * Summoner Helmets
-*Actual wiki page
+* Actual wiki page
